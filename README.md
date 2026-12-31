@@ -17,15 +17,25 @@ Node.js, Express, EJS, bcrypt, jsonwebtoken, cookie-parser. Data is stored in JS
 
 ## Project Structure
 
-```
-controllers/   loginController.js, registerController.js
-middleware/    auth.js
-views/         login.ejs, register.ejs, admin.ejs
-app.js
-user.json      (local only)
-hostel.json    (local only)
-```
-
+AZAAD-HMS/
+│
+├── controllers/
+│   ├── loginController.js
+│   └── registerController.js
+│
+├── middleware/
+│   └── auth.js
+│
+├── views/
+│   ├── login.ejs
+│   ├── register.ejs
+│   └── admin.ejs
+│
+├── app.js
+├── user.json
+├── hostel.json
+├── .gitignore
+└── README.md
 ## Run Locally
 
 ```bash
