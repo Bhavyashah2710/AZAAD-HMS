@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - AZAAD HMS</title>
+</head>
+<body>
+
+    <h1>Login in HMS</h1>
+
+    <form action="/login" method="POST">
+
+        <label for="userrole">Role:</label>
+        <select id="userrole" name="userrole" required>
+            <option value="Super Admin">Super Admin</option>
+            <option value="student">Student</option>
+            <option value="rector">Rector</option>
+        </select>
+
+        <br><br>
+
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required>
+
+        <br><br>
+
+        <label for="useremail">Email:</label>
+        <input type="email" id="useremail" name="useremail" required>
+
+        <br><br>
+
+        <label for="userpassword">Password:</label>
+        <input type="password" id="userpassword" name="userpassword" required>
+
+        <br><br>
+
+        <button type="submit">Login</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>

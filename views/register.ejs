@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - AZAAD HMS</title>
+</head>
+<body>
+
+    <h1>Register in HMS</h1>
+
+    <form action="/register" method="POST">
+
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required>
+
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <br><br>
+
+        <label for="enrollmentNumber">Enrollment Number:</label>
+        <input type="number" id="enrollmentNumber" name="enrollmentNumber" required>
+
+        <br><br>
+
+        <label for="mobileNumber">Mobile Number:</label>
+        <input type="tel" id="mobileNumber" name="mobileNumber" required>
+
+        <br><br>
+
+        <label for="role">Role:</label>
+        <select id="role" name="role" required>
+            <option value="Super Admin">Super Admin</option>
+            <option value="student">Student</option>
+            <option value="rector">Rector</option>
+        </select>
+
+        <br><br>
+
+        <label for="terms">
+            <input type="checkbox" id="terms" name="terms" value="accepted" required>
+            I agree to the
+            <a href="/privacy">Privacy Policy</a> and Terms of Use.
+        </label>
+
+        <br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>
