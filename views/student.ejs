@@ -1,0 +1,17 @@
+<%- include('partials/header', { title: 'Student Page' }) %>
+<%- include('partials/style') %>
+
+    <div class="top">
+        <a href="/logout"><button type="button">Logout</button></a>
+    </div>
+
+    <h1>Student Page</h1>
+
+    <h1>Hey <u><b><%= user.username %> (<%= user.role %>)!</b></u></h1>
+    <h2>Welcome to AZAAD HMS</h2>
+
+    <button type="button" onclick="alert('Coming soon')">File a Complaint</button>
+    <button type="button" onclick="alert('Coming soon')">Fees Status</button>
+    <button type="button" onclick="alert('Coming soon')">Contact Rector</button>
+
+<%- include('partials/footer') %>

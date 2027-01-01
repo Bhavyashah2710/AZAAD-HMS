@@ -1,12 +1,4 @@
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Register - AZAAD HMS</title>
-</head>
-<body>
+<%- include('partials/header', { title: 'Register' }) %>
 
     <h1>Register in HMS</h1>
 
@@ -40,8 +32,6 @@
         <label for="role">Role:</label>
         <select id="role" name="role" required>
             <option value="Super Admin">Super Admin</option>
-            <option value="student">Student</option>
-            <option value="rector">Rector</option>
         </select>
 
         <br><br>
@@ -59,5 +49,4 @@
 
     </form>
 
-</body>
-</html>
+<%- include('partials/footer') %>

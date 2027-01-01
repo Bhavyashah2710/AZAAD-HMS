@@ -1,12 +1,4 @@
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login - AZAAD HMS</title>
-</head>
-<body>
+<%- include('partials/header', { title: 'Login' }) %>
 
     <h1>Login in HMS</h1>
 
@@ -17,11 +9,12 @@
             <option value="Super Admin">Super Admin</option>
             <option value="student">Student</option>
             <option value="rector">Rector</option>
+            <option value="hostel">Hostel</option>
         </select>
 
         <br><br>
 
-        <label for="username">Username:</label>
+        <label for="username">Username / Hostel Name:</label>
         <input type="text" id="username" name="username" required>
 
         <br><br>
@@ -41,5 +34,4 @@
 
     </form>
 
-</body>
-</html>
+<%- include('partials/footer') %>

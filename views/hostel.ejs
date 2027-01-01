@@ -1,0 +1,31 @@
+<%- include('partials/header', { title: 'Hostel Page' }) %>
+<%- include('partials/style') %>
+
+    <div class="top">
+        <button type="button" onclick="document.getElementById('rectorForm').hidden = false">Register Rector</button>
+        <a href="/logout"><button type="button">Logout</button></a>
+    </div>
+
+    <h1>Hostel Page</h1>
+
+    <h1>Hey <u><b><%= user.username %> (<%= user.role %>)!</b></u></h1>
+    <h2>Welcome to AZAAD HMS</h2>
+
+    <form id="rectorForm" action="/add-rector" method="POST" hidden>
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mobileNumber">Mobile Number:</label>
+        <input type="tel" id="mobileNumber" name="mobileNumber" required>
+
+        <button type="submit">Register Rector</button>
+        <button type="reset">Reset</button>
+    </form>
+
+<%- include('partials/footer') %>
